@@ -1,0 +1,47 @@
+<section class="search-page">
+    <div class="search-header">
+        <div class="search-input-wrapper">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" placeholder="Search tracks, albums, or artists..." autocomplete="off">
+            <div class="search-focus-border"></div>
+        </div>
+        <button id="search-btn" class="glow-btn"><i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div id="search-status" class="hidden">
+        <div class="loader-pulse"></div>
+        <span>Searching the grid...</span>
+    </div>
+
+    <div id="search-results-grid"></div>
+    
+    <div class="load-more-wrapper">
+        <button id="load-more-btn" class="hidden glow-btn outline"><i class="fas fa-plus"></i> Load More</button>
+    </div>
+
+    <div id="context-menu" class="hidden glass-menu">
+        <div class="context-item" id="ctx-play-next"><i class="fas fa-step-forward"></i> Play Next</div>
+        <div class="context-item" id="ctx-download"><i class="fas fa-download"></i> Save to Library</div>
+        <div class="context-item disabled"><i class="fas fa-heart"></i> Save to Liked</div>
+        <div class="context-item disabled"><i class="fas fa-folder-plus"></i> Add to Playlist</div>
+    </div>
+
+    <div id="format-modal" class="modal hidden">
+        <div class="modal-content glass-modal">
+            <div class="modal-header">
+                <h3 id="modal-title">Select Format</h3>
+                <button id="close-modal-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="modal-loader" class="hidden"><i class="fas fa-circle-notch fa-spin"></i> Resolving manifests...</div>
+            <div id="modal-body" class="hidden">
+                <h4><i class="fas fa-music"></i> Audio Formats</h4>
+                <div id="audio-formats-list" class="format-list"></div>
+                <h4><i class="fas fa-video"></i> Video Formats</h4>
+                <div id="video-formats-list" class="format-list"></div>
+            </div>
+            <div class="modal-actions hidden" id="modal-actions">
+                <button id="btn-save-lib" class="action-btn primary glow-btn"><i class="fas fa-download"></i> Save to Library</button>
+            </div>
+        </div>
+    </div>
+</section>
